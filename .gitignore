@@ -1,0 +1,11 @@
+# Compiled binaries
+sender
+receiver
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Harness output logs
+playout_log.json
+relay_stats.json
